@@ -1,0 +1,8 @@
+# Shreyansh Singh — Software Engineer (Backend & AI)
+
+> Portfolio of Shreyansh Singh, a Software Development Engineer at AppsForBharat in Bangalore, India. Works on recommendation engines, OpenSearch-based retrieval, payment/booking flows and agentic AI (LangGraph) with Go, PostgreSQL and AWS. B.Tech in Computer Science and Engineering from MANIT Bhopal (2022–2026).
+
+- [Portfolio](/): about, experience, projects and contact
+- [GitHub](https://github.com/pikachusensei): AIGuruji, QuakeRoute, AI Video Authenticity Detector, Splitwise Backend (Go), Prime-OCR, QueueCTL, Baymax
+- [LinkedIn](https://www.linkedin.com/in/shreyansh-singh-279003257)
+- [Blog — Shreyansh Sensei](https://sensei-shreyansh.hashnode.dev): articles on statistics, probability and engineering
