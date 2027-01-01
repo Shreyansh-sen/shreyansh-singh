@@ -6,7 +6,8 @@ import "./globals.css";
 const sans = Space_Grotesk({ variable: "--font-sans", subsets: ["latin"], display: "swap" });
 const mono = JetBrains_Mono({ variable: "--font-mono", subsets: ["latin"], display: "swap" });
 
-const title = `${site.name} — ${site.role}`;
+// name first: it is what people search for
+const title = `${site.name} | ${site.role} at ${site.company}`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -36,8 +37,8 @@ export const metadata: Metadata = {
     follow: true,
     googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
   },
-  // ✏️ paste the token from Google Search Console → "HTML tag" verification
-  verification: process.env.GOOGLE_SITE_VERIFICATION ? { google: process.env.GOOGLE_SITE_VERIFICATION } : undefined,
+  // Search Console: a GOOGLE_SITE_VERIFICATION repo variable overrides the code in content/site.ts
+  verification: { google: process.env.GOOGLE_SITE_VERIFICATION || site.googleVerification },
   formatDetection: { email: false, telephone: false },
 };
 

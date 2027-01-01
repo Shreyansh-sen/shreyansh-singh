@@ -42,6 +42,8 @@ jobs:
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
           # set a repository variable SITE_URL if you add a custom domain
           NEXT_PUBLIC_SITE_URL: ${{ vars.SITE_URL || steps.pages.outputs.base_url }}
+          # Google Search Console "HTML tag" code: add it as a repository variable
+          GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
 
       - uses: actions/upload-pages-artifact@v3
         with:

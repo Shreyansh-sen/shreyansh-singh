@@ -8,9 +8,15 @@
 export const site = {
   name: "Shreyansh Singh",
   shortName: "Shreyansh",
+  givenName: "Shreyansh",
+  familyName: "Singh",
+  // other names people may search you by (used in structured data)
+  alternateNames: ["Shreyansh", "Shreyansh Sensei"],
   role: "Software Engineer · Backend & AI",
-  // ✏️ set NEXT_PUBLIC_SITE_URL in .env (see .env.example) once you have a domain
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://shreyansh.dev",
+  // the deploy workflow sets NEXT_PUBLIC_SITE_URL; this fallback is the current GitHub Pages address
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://shreyansh-sen.github.io/shreyansh-singh",
+  // Google Search Console "HTML tag" code (public by design: it is printed in the page)
+  googleVerification: "5sAsuipefIjJolRokGLDqVTETNQQgR9xZy4OeMgj3lA",
   locale: "en_IN",
   location: "Bangalore, India",
   company: "AppsForBharat",
@@ -19,6 +25,9 @@ export const site = {
   keywords: [
     "Shreyansh Singh",
     "Shreyansh Singh software engineer",
+    "Shreyansh Singh portfolio",
+    "Shreyansh Singh Bangalore",
+    "Shreyansh Singh backend engineer",
     "Shreyansh Singh MANIT Bhopal",
     "Shreyansh Singh AppsForBharat",
     "backend engineer Bangalore",
@@ -40,7 +49,7 @@ export const site = {
 export const about = {
   headline: "I build the backend and AI systems that decide what people discover, hear and get reminded about in AppsForBharat's devotional apps.",
   paragraphs: [
-    "I'm a Software Development Engineer at AppsForBharat in Bangalore. I work across recommendation engines, OpenSearch-based retrieval, payment and booking flows, and agentic AI, mostly in Go, PostgreSQL and AWS.",
+    "I'm Shreyansh Singh, a Software Development Engineer at AppsForBharat in Bangalore. I work across recommendation engines, OpenSearch-based retrieval, payment and booking flows, and agentic AI, mostly in Go, PostgreSQL and AWS.",
     "I studied Computer Science and Engineering at MANIT Bhopal (2022–2026). Outside work I build AI side projects, solve problems on LeetCode, Codeforces and CodeChef, and write about statistics and probability on my blog.",
   ],
   stats: [
